@@ -1,0 +1,27 @@
+{
+ "asep": {
+  "password": "369",
+  "email": "asep@gmail.com",
+  "saldo": 0
+ },
+ "ijtar": {
+  "password": "147",
+  "email": "ijtar@gmail.com",
+  "saldo": 0
+ },
+ "rahman": {
+  "password": "456",
+  "email": "rahman@gmail.com",
+  "saldo": 0
+ },
+ "z": {
+  "password": "1",
+  "email": "z@gmail.com",
+  "saldo": 0
+ },
+ "zahran": {
+  "password": "123",
+  "email": "zahran@gmail.com",
+  "saldo": 0
+ }
+}
