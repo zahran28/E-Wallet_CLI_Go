@@ -1,22 +1,27 @@
 {
- "asep": {
-  "password": "369",
-  "email": "asep@gmail.com",
-  "saldo": 0
- },
- "ijtar": {
-  "password": "147",
-  "email": "ijtar@gmail.com",
-  "saldo": 0
- },
- "rahman": {
-  "password": "456",
-  "email": "rahman@gmail.com",
-  "saldo": 0
- },
- "zahran": {
-  "password": "123",
-  "email": "zahran@gmail.com",
-  "saldo": 0
- }
+  "asep": {
+    "password": "369",
+    "email": "asep@gmail.com",
+    "saldo": 8000000
+  },
+  "ijtar": {
+    "password": "147",
+    "email": "ijtar@gmail.com",
+    "saldo": 1236598745
+  },
+  "rahman": {
+    "password": "456",
+    "email": "rahman@gmail.com",
+    "saldo": 456987321704987
+  },
+  "z": {
+    "password": "1",
+    "email": "z@gmail.com",
+    "saldo": 99543011328736268
+  },
+  "zahran": {
+    "password": "123",
+    "email": "zahran@gmail.com",
+    "saldo": 110000000
+  }
 }

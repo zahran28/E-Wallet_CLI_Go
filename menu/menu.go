@@ -7,41 +7,53 @@ import (
 	"time"
 )
 
-func Home(user string) {
+func Home(username string) {
+
 	now := time.Now()
 	hour := now.Hour()
 
-	if hour >= 5 && hour < 12 {
-		fmt.Println("Selamat pagi!", user)
-	} else if hour >= 12 && hour < 15 {
-		fmt.Println("Selamat siang!", user)
-	} else if hour >= 15 && hour < 18 {
-		fmt.Println("Selamat sore!", user)
-	} else {
-		fmt.Println("Selamat malam!", user)
-	}
+	helper.TimeGreeting(hour, username)
 
 	for {
-		fmt.Println("1. Lihat acount")
-		fmt.Println("2. Lihat saldo")
-		fmt.Println("3. Transfer saldo")
-		fmt.Println("4. Lihat riwayat")
-		fmt.Println("5. Top up saldo ")
-		fmt.Println("6. Logout : ")
+		fmt.Println("\n==============================")
+		fmt.Println("          MENU UTAMA          ")
+		fmt.Println("==============================")
+		fmt.Println("1. Lihat Akun")
+		fmt.Println("2. Lihat Saldo")
+		fmt.Println("3. Transfer Saldo")
+		fmt.Println("4. Lihat Riwayat Transaksi")
+		fmt.Println("5. Top Up Saldo")
+		fmt.Println("6. Logout")
+		fmt.Println("==============================")
 
-		pilihan := strings.TrimSpace(helper.Input("Pilihan (1-6): "))
+		pilihan := strings.TrimSpace(helper.Input("Pilih menu (1-6): "))
 
 		switch pilihan {
 		case "1":
-
+			Account(username)
 		case "2":
+			Saldo(username)
 		case "3":
+			TransferSaldo(username)
 		case "4":
+			riwayat := GetHistory(username)
+			if len(riwayat) == 0 {
+				fmt.Println("\nBelum ada transaksi.\n")
+			} else {
+				fmt.Println("\n--- Riwayat Transaksi ---")
+				for _, tx := range History {
+					fmt.Printf("Dari : %s -> Ke : %s | Jumlah : %s | Waktu : %s\n",
+						tx.From, tx.To, helper.FormatRupiah(tx.Amount), tx.Time)
+				}
+				fmt.Println("--------------------------\n")
+			}
 		case "5":
+			Topup(username)
 		case "6":
+			fmt.Println("\nTerima kasih telah menggunakan layanan kami.\n")
 			return
 		default:
-			fmt.Println("pilihan tidak valid! masukan input yang benar")
+			fmt.Println("\n[!] Pilihan tidak valid. Silakan masukkan angka antara 1-6.\n")
 		}
 	}
 
